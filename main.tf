@@ -28,13 +28,13 @@ variable "region" {
 
 variable "pipeline_name" {
   type        = string
-  default     = "github-codepipeline"
+  default     = "54github-codepipeline"
   description = "CodePipeline name"
 }
 
 variable "project_name" {
   type        = string
-  default     = "github-codebuild-project"
+  default     = "54github-codebuild-project"
   description = "CodeBuild project name"
 }
 
